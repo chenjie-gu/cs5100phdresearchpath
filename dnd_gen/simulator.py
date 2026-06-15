@@ -1,12 +1,7 @@
 """
 Combat simulator.
 
-Re-implements the simulation environment from Shyne & Cooper (2024) at the
-"pragmatic core" fidelity level: positioning is abstracted to melee/ranged
-range bands rather than a full 2D grid, but the turn structure, the four
-personas, multi-encounter "days", and BOTH simulation modes (probabilistic
-and expected/deterministic) are implemented.
-
+Re-implements the simulation environment from Shyne & Cooper (2024) 
 Combat ends when one side is fully dead, or a turn cap is reached.
 """
 
