@@ -1,11 +1,4 @@
 """
-EXTENSION MODULE (not in the original paper).
-
-Shyne & Cooper (2024) keep the party FIXED and only evolve the encounters;
-their mutation operator randomly adds/removes a monster from one encounter.
-
-This module implements a different, user-requested design:
-
   * An individual is encoded as a fixed-length VECTOR:
         [ m1, m2, ..., m_E , p1[stats], p2[stats], ..., pP[stats] ]
     where each m_i is one encounter (a group of monsters for one day-slot)
@@ -16,19 +9,6 @@ This module implements a different, user-requested design:
     identical, and at positions that DIFFER randomly inherits one parent's
     value.
 
-HONEST NAMING NOTE (read before the viva):
-  By the standard GA definitions this two-parent "keep-shared / pick-differing"
-  operator is UNIFORM CROSSOVER, not mutation — mutation acts on a single
-  individual. It is named `mutate` here only because the presentation described
-  it that way. A separate `perturb` operator provides true (single-parent)
-  mutation, which is required so that genuinely new stat values can enter the
-  population (crossover alone can only shuffle existing genes).
-
-DEVIATION NOTE:
-  Making player stats evolvable changes the problem from the paper's
-  "given a fixed party, design encounters" to "co-design encounters AND the
-  party". The balance fitness assumes a fixed party in its leave-one-out step,
-  so results are not directly comparable to the paper.
 """
 
 from __future__ import annotations
