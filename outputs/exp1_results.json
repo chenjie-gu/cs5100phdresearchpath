@@ -1,0 +1,72 @@
+[
+  {
+    "objective": "difficulty",
+    "mode": "expected",
+    "evolved": 0.04440208008018496,
+    "ground_truth": 0.33442395446594786,
+    "sec_per_call": 6.807208061218261e-05
+  },
+  {
+    "objective": "difficulty",
+    "mode": "4",
+    "evolved": 0.13022349951333936,
+    "ground_truth": 0.19467428320592584,
+    "sec_per_call": 0.00021840989589691162
+  },
+  {
+    "objective": "difficulty",
+    "mode": "10",
+    "evolved": 0.15484123498204036,
+    "ground_truth": 0.17833922184640286,
+    "sec_per_call": 0.0005135723948478699
+  },
+  {
+    "objective": "difficulty",
+    "mode": "50",
+    "evolved": 0.15843899435299488,
+    "ground_truth": 0.18248510352390435,
+    "sec_per_call": 0.0024033352732658387
+  },
+  {
+    "objective": "difficulty",
+    "mode": "100",
+    "evolved": 0.1660436501457313,
+    "ground_truth": 0.1659899009993964,
+    "sec_per_call": 0.005054234862327576
+  },
+  {
+    "objective": "balance",
+    "mode": "expected",
+    "evolved": 0.1365853658536585,
+    "ground_truth": 0.6429261311992801,
+    "sec_per_call": 0.00023771613836288453
+  },
+  {
+    "objective": "balance",
+    "mode": "4",
+    "evolved": 0.3266122893578344,
+    "ground_truth": 0.5379352725268385,
+    "sec_per_call": 0.0010183876752853393
+  },
+  {
+    "objective": "balance",
+    "mode": "10",
+    "evolved": 0.4145760665138643,
+    "ground_truth": 0.5463735632489336,
+    "sec_per_call": 0.0024540671706199647
+  },
+  {
+    "objective": "balance",
+    "mode": "50",
+    "evolved": 0.4369029066808413,
+    "ground_truth": 0.4813443870878569,
+    "sec_per_call": 0.012389497756958008
+  },
+  {
+    "objective": "balance",
+    "mode": "100",
+    "evolved": 0.4289374835942249,
+    "ground_truth": 0.4444884425571312,
+    "sec_per_call": 0.0249006125330925
+  }
+]
