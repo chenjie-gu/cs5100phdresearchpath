@@ -1,14 +1,7 @@
 """
 Creature and action data model.
 
-A pragmatic-core re-implementation of the combat entities described in
-Shyne & Cooper (2024), "No Player Left Behind". Positioning is abstracted:
-instead of a 2D grid we model a single scalar "range band" per creature
-(melee vs. ranged) which is enough to drive the four personas without a
-full grid simulation.
-
-All stat blocks here are original homebrew (SRD-style) invented for this
-project. No copyrighted Wizards of the Coast content is reproduced.
+All stat blocks here are invented for this project. No copyrighted Wizards of the Coast content is reproduced.
 
 Dice notation: "2d4+1" => roll a 4-sided die twice, sum, add 1.
 """

@@ -1,12 +1,9 @@
 """
-  * An individual is encoded as a fixed-length VECTOR:
-        [ m1, m2, ..., m_E , p1[stats], p2[stats], ..., pP[stats] ]
-    where each m_i is one encounter (a group of monsters for one day-slot)
+    An individual is encoded as a fixed-length vector where each m_i is one encounter 
     and each p_j[stats] is a player character's stat block.
-
-  * The variation operator (named `mutate` per the user's request) takes TWO
+    The variation operator takes two
     individuals, compares them position-by-position, keeps positions that are
-    identical, and at positions that DIFFER randomly inherits one parent's
+    identical, and at positions that differ randomly inherits one parent's
     value.
 
 """

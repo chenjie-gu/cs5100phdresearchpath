@@ -1,12 +1,11 @@
 """
-Homebrew stat blocks (original content).
+Homebrew stat blocks 
 
-A four-member party (one creature per persona) plus a small bestiary of
-low-challenge monsters. All names, numbers, and flavour are invented for
+A four-member party plus a small bestiary of
+low-challenge monsters. All things are invented for
 this project; none are reproduced from any published rulebook.
 
-Stats are tuned to roughly level-1 power so that early encounters are
-swingy (matching the paper's motivation for the expected-value method).
+Stats are tuned to roughly level-1 power so that early encounters are swingy.
 """
 
 from __future__ import annotations

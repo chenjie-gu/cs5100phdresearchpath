@@ -1,18 +1,8 @@
 """
 Fitness functions.
 
-Implements the two fitness functions from Shyne & Cooper (2024), both as
-MINIMIZATION objectives.
+Implements the two fitness functions from Shyne & Cooper (2024), both as minimization objectives.
 
-Difficulty fitness (Eq. 1 in the paper):
-    sqrt( ( sum_e [ sum_n (d_e - s_{e,n})^2 / N ] ) / E )
-  where d_e is the desired ending party health for encounter e, and
-  s_{e,n} is the simulated ending health for encounter e in playthrough n.
-
-Balance fitness:
-    0.7 * (1 - D_avg) + 0.3 * (D_sd)
-  where D = [d_1..d_P], d_i = average reduction in final-encounter ending
-  health caused by removing player i from the party.
 """
 
 from __future__ import annotations

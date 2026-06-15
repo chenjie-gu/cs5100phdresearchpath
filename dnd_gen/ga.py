@@ -1,24 +1,5 @@
 """
 Genetic algorithm for evolving combat days.
-
-Implements the GA from Shyne & Cooper (2024):
-  - Representation: a "day" is a list of E encounters; each encounter is a
-    list of 1..10 monster templates drawn from a GM-supplied set.
-  - Initialization: each encounter gets 1..10 random monsters.
-  - Mutation: see `genes.py`. The default `mutate` here is a TWO-parent vector
-    operator (compare two individuals, keep shared genes, randomly pick at
-    differing genes) named per the project presentation; by the textbook
-    definition this is uniform crossover. `perturb` provides true single-parent
-    mutation (add/remove a monster; optionally nudge a player stat).
-  - Cross-over: swap one encounter (by time index) between two individuals.
-  - EXTENSION: with GAConfig.evolve_party=True, player stat blocks are part of
-    the genome and are recombined/mutated (deviates from the paper, which keeps
-    the party fixed).
-  - Selection:
-      * single-objective: elitism + tournament on a scalar fitness
-      * multi-objective: NSGA-II non-dominated sorting + crowding distance
-        (Deb et al. 2000)
-
 Objectives are minimized.
 """
 
